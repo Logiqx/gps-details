@@ -67,7 +67,7 @@ $$
 \sigma_{v_{e}v_{n}} & \sigma_{v_{e}}^{2}\end{matrix}\right]
 $$
 
-The remainder of this document will describe all of the calculations for the 2D measures.
+Covariance matrices are symmetrical so $\sigma_{v_{n}v_{e}}$ is equal to $\sigma_{v_{e}v_{n}}$.
 
 
 
@@ -137,7 +137,7 @@ $$
 \left[\begin{matrix}\frac{v_{n}}{s}\\ \frac{v_{e}}{s}\end{matrix}\right]
 $$
 
-Multiplying the matrices together yields the expanded scalar equation for $\sigma_s^2$:
+Multiplying the matrices together yields the expanded scalar equation for $\sigma_s^2$. The result has been re-factored based on the knowledge that $\sigma_{v_{n}v_{e}}$ is equal to $\sigma_{v_{e}v_{n}}$:
 
 $$
 \sigma_{s}^{2}\approx
@@ -200,8 +200,7 @@ $$
 \left[\begin{matrix}-\frac{v_{e}}{s^2}\\ \frac{v_{n}}{s^2}\end{matrix}\right]
 $$
 
-Expanding the matrix multiplication yields the scalar variance ($\sigma_{\psi}^2$):
-
+Multiplying the matrices together yields the expanded scalar equation for $\sigma_s^2$. The result has been re-factored based on the knowledge that $\sigma_{v_{n}v_{e}}$ is equal to $\sigma_{v_{e}v_{n}}$:
 $$
 \sigma_{\psi}^2 \approx \frac{v_{e}^{2}\sigma_{v_{n}}^{2}
 + v_{n}^{2}\sigma_{v_{e}}^{2} - 2v_{n}v_{e}\sigma_{v_{n}v_{e}}}{s^{4}}
