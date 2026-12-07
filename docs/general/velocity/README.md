@@ -24,11 +24,13 @@ Measures such as Speed Over Ground (SOG) and Couse Over Ground (COG) are calcula
 
 ### Motivation
 
-This aim of this page is to document how SOG, COG, sAcc, and hAcc are calculated within a typical GNSS receiver.
+The calculations on this page illustrate how SOG, COG, sAcc, and hAcc are calculated within a typical GNSS receiver.
 
 All of the calculations on this page have been verified against the u-blox M10 using `UBX-NAV-PVT` and `UBX-NAV-COV`.
 
-The verification was done in Excel and the workbook is available for [download](SYRAC_E2_2026-12-05_19-20.xlsx).
+This answers questions such as whether sAcc and cAcc are 1-sigma, and whether sAcc relates to 2D or 3D speed.
+
+All of the verification was done in Excel and the workbook is available for [download](SYRAC_E2_2026-12-05_19-20.xlsx).
 
 
 
@@ -229,8 +231,12 @@ $$
 
 
 
-### Notes
+### Summary
+
+Some notes which summarise sAcc and cAcc:
 
 - sAcc and cAcc are both 1-sigma estimates (i.e. 68% confidence)
-- The units are m/s for $\sigma_{s}$ and radians for $\sigma_{\psi }$
+- The units are m/s for $\sigma_{s}$ and degrees for $\sigma_{\psi,\text{deg}}$
+- sAcc is specific to 2D speed, not 3D speed
 - sAcc scales with $\frac{1}{s}$ while cAcc scales with $\frac{1}{s^2}$.
+
