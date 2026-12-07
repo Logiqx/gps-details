@@ -128,7 +128,7 @@ $$
 \frac{v_{e}}{s}
 $$
 
-The partial derivates can then be substituted back into the Jacobian vector:
+The partial derivatives can then be substituted back into the Jacobian vector:
 
 $$
 \mathrm{J}_s =
@@ -150,7 +150,7 @@ $$
 \sigma_{s}^{2}\approx
 \frac{v_{n}^{2} \sigma_{v_{n}}^{2} +
 v_{e}^{2} \sigma_{v_{e}}^{2} +
-2v_{n}v_{e} \sigma_{v_{ne}}}{s^2}
+2v_{n}v_{e} \sigma_{v_{n}v_{e}}}{s^2}
 $$
 
 The 1-sigma speed accuracy ($\sigma_{s}$) is calculated by taking the square root of $\sigma_s^2$:
@@ -159,7 +159,7 @@ $$
 \sigma_s \approx \frac{1}{s} \cdot
 \sqrt{v_{n}^2 \sigma_{v_{n}}^2 +
 v_{e}^2 \sigma_{v_{e}}^2 +
-2v_{n}v_{e} \sigma_{v_{ne}}}
+2v_{n}v_{e} \sigma_{v_{n}v_{e}}}
 $$
 
 ≈ reflects a first-order Taylor expansion, which holds well when speed is high relative to velocity noise ($s \gg \sigma_s$) but breaks down near zero velocity.
@@ -190,7 +190,7 @@ $$
 \frac{v_{n}}{s^2}
 $$
 
-The partial derivates can then be substituted back into the Jacobian vector:
+The partial derivatives can then be substituted back into the Jacobian vector:
 
 $$
 \mathrm{J}_\psi =
@@ -226,7 +226,7 @@ $$
 The value of ($\sigma_{\psi}$) uses radians but can easily be converted to degrees:
 
 $$
-\sigma_{\psi,\text{deg}} = \sigma_\psi \cdot \frac{180}{\pi}
+\sigma_{\psi,\text{deg}} = \sigma_\psi \cdot \frac{180^\circ}{\pi}
 $$
 
 ≈ reflects a first-order Taylor expansion, which holds well when speed is high relative to velocity noise ($s \gg \sigma_s$) but breaks down near zero velocity.
