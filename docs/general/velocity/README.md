@@ -233,10 +233,15 @@ $$
 
 ### Summary
 
-Some notes which summarise sAcc and cAcc:
+Some notes about speed accuracy (sAcc):
 
-- sAcc and cAcc are both 1-sigma estimates
-- sAcc units are m/s and cAcc units are degrees
-- sAcc relates specifically to SOG, not 3D speed
-- sAcc scales with $\frac{1}{s}$ and cAcc scales with $\frac{1}{s^2}$.
+- sAcc relates to SOG, not 3D speed
+- sAcc is the 1-sigma error estimate
+- sAcc units are m/s
+- sAcc scales with $\frac{1}{s}$
 
+Some notes about course accuracy (cAcc):
+
+- cAcc is the 1-sigma error estimate
+- cAcc units are degrees
+- cAcc scales with $\frac{1}{s^2}$
