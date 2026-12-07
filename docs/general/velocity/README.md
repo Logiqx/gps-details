@@ -40,24 +40,24 @@ All of the verification was done in Excel and the workbook is available for down
 The velocity vector ($\mathbf{v}$) contains the individual velocity components:
 
 $$
-\mathbf{v} = \begin{bmatrix} v_{n} \\ v_{e} \\ v_{d} \end{bmatrix}
+\mathbf{v} = \left[\begin{matrix} v_{n} \\ v_{e} \\ v_{d} \end{matrix}\right]
 $$
 
 The velocity covariance matrix ($\mathrm{P}_v$) represents uncertainties in the velocity components:
 
 $$
 \mathrm{P}_v = 
-\begin{bmatrix}
+\left[\begin{matrix}
 \sigma_{v_{n}}^2 & \sigma_{v_{n} v_{e}} & \sigma_{v_{n} v_{d}} \\
 \sigma_{v_{e} v_{n}} & \sigma_{v_{e}}^2 & \sigma_{v_{e} v_{d}} \\
 \sigma_{v_{d} v_{n}} & \sigma_{v_{d} v_{e}} & \sigma_{v_{d}}^2
-\end{bmatrix}
+\end{matrix}\right]
 $$
 
 When working in 2D it is possible to use a simplified velocity vector:
 
 $$
-\mathbf{v} = \begin{bmatrix} v_{n} \\ v_{e} \end{bmatrix}
+\mathbf{v} = \left[\begin{matrix} v_{n} \\ v_{e} \end{matrix}\right]
 $$
 
 The simplified velocity vector has the corresponding 2 x 2 covariance matrix:
@@ -90,13 +90,14 @@ $$
 \psi = \mathrm{atan2}\>(v_{e},v_{n})
 $$
 
-The value of $\psi$ uses radians but can easily be converted to degrees:
+It is worth noting that the parameters for atan2 can vary on different platforms. This example works in Python.
 
+The value of $\psi$ uses radians but can easily be converted to degrees:
 $$
 \psi_{\text{deg}} = \psi \times \frac{180^\circ}{\pi}
 $$
 
-Receivers typically normalise results to [$0^\circ, 360^\circ] by adding $2\pi$ (or $360^{\circ}$) when $\psi < 0$.
+Receivers typically normalise results to $[0^\circ, 360^\circ]$ by adding $2\pi$ (or $360^{\circ}$) when $\psi < 0$.
 
 
 
