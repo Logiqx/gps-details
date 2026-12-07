@@ -200,7 +200,8 @@ $$
 \left[\begin{matrix}-\frac{v_{e}}{s^2}\\ \frac{v_{n}}{s^2}\end{matrix}\right]
 $$
 
-Multiplying the matrices together yields the expanded scalar equation for $\sigma_s^2$. The result has been re-factored based on the knowledge that $\sigma_{v_{n}v_{e}}$ is equal to $\sigma_{v_{e}v_{n}}$:
+Multiplying the matrices together yields the expanded scalar equation for $\sigma_\psi^2$. The result has been re-factored based on the knowledge that $\sigma_{v_{n}v_{e}}$ is equal to $\sigma_{v_{e}v_{n}}$:
+
 $$
 \sigma_{\psi}^2 \approx \frac{v_{e}^{2}\sigma_{v_{n}}^{2}
 + v_{n}^{2}\sigma_{v_{e}}^{2} - 2v_{n}v_{e}\sigma_{v_{n}v_{e}}}{s^{4}}
@@ -211,8 +212,7 @@ The 1-sigma heading accuracy ($\sigma_{\psi}$) is calculated by taking the squar
 $$
 \sigma_{\psi} \approx \frac{1}{s^2} \cdot
 \sqrt{v_{e}^{2}\sigma_{v_{n}}^{2}
-+ v_{n}^{2}\sigma_{v_{e}}^{2}
-- 2v_{n}v_{e}\sigma_{v_{n}v_{e}}}
++ v_{n}^{2}\sigma_{v_{e}}^{2} - 2v_{n}v_{e}\sigma_{v_{n}v_{e}}}
 $$
 
 The value of ($\sigma_{\psi}$) uses radians but can easily be converted to degrees:
