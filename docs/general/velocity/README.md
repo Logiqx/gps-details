@@ -18,13 +18,13 @@ These are subsequently translated into the following:
 - Position is converted to latitude, longitude, and height
 - Velocity is converted to North, East, Down (NED) components (${v_n}, {v_e}, {v_d}$)
 
-Measures such as Speed Over Ground (SOG) and Couse Over Ground (COG) are calculated from the NED components.
+Measures such as Speed Over Ground (SOG) and Course Over Ground (COG) are calculated from the NED components.
 
 
 
 ### Motivation
 
-The calculations on this page illustrate how SOG, COG, sAcc, and hAcc are calculated within a typical GNSS receiver.
+The calculations on this page illustrate how SOG, COG, sAcc, and cAcc are calculated within a typical GNSS receiver.
 
 All of the calculations on this page have been verified against the u-blox M10 using `UBX-NAV-PVT` and `UBX-NAV-COV`.
 
@@ -70,7 +70,7 @@ $$
 The velocity vector and covariance matrix can be used to calculate the following:
 
 - Speed Over Ground (SOG)
-- Course over Ground (COG)
+- Course Over Ground (COG)
 - Speed Accuracy (sAcc)
 - Course Accuracy (cAcc)
 
@@ -78,7 +78,7 @@ The remainder of this document will describe all of the calculations.
 
 
 
-### Speed over Ground (SOG)
+### Speed Over Ground (SOG)
 
 Speed Over Ground (SOG) is the magnitude (Euclidean norm) of the 2D velocity vector:
 
@@ -88,9 +88,9 @@ $$
 
 
 
-### Course over Ground (COG)
+### Course Over Ground (COG)
 
-Course over Ground (COG) is the clockwise heading $\psi$ measured from North (azimuth):
+Course Over Ground (COG) is the clockwise heading $\psi$ measured from North (azimuth):
 
 $$
 \psi = \mathrm{atan2}\>(v_{e},v_{n})
@@ -148,21 +148,23 @@ Multiplying the matrices together yields the expanded scalar equation for $\sigm
 
 $$
 \sigma_{s}^{2}\approx
-\frac{v_{n}^{2} \sigma_{n}^{2} +
-v_{e}^{2} \sigma_{e}^{2} +
-2v_{n}v_{e} \sigma_{ne}}{s^2}
+\frac{v_{n}^{2} \sigma_{v_{n}}^{2} +
+v_{e}^{2} \sigma_{v_{e}}^{2} +
+2v_{n}v_{e} \sigma_{v_{ne}}}{s^2}
 $$
 
 The 1-sigma speed accuracy ($\sigma_{s}$) is calculated by taking the square root of $\sigma_s^2$:
 
 $$
 \sigma_s \approx \frac{1}{s} \cdot
-\sqrt{v_{n}^2 \sigma_{n}^2 +
-v_{e}^2 \sigma_{e}^2 +
-2v_{n}v_{e} \sigma_{ne}}
+\sqrt{v_{n}^2 \sigma_{v_{n}}^2 +
+v_{e}^2 \sigma_{v_{e}}^2 +
+2v_{n}v_{e} \sigma_{v_{ne}}}
 $$
 
 ≈ reflects a first-order Taylor expansion, which holds well when speed is high relative to velocity noise ($s \gg \sigma_s$) but breaks down near zero velocity.
+
+Note: The speed terms cancel such that speed uncertainty is independent of speed $s^{0}$ assuming constant velocity covariance.
 
 
 
@@ -174,7 +176,7 @@ $$
 \mathrm{J}_\psi=\left[\begin{matrix}\frac{\partial \psi}{\partial v_{n}}&\frac{\partial \psi}{\partial v_{e}}\end{matrix}\right]
 $$
 
-Partial derivatives can be calculated using the power rule and the chain rule:
+Partial derivatives can be calculated using the quotient rule and the chain rule:
 
 $$
 \frac{\partial \psi}{\partial v_{n}} =
@@ -229,6 +231,8 @@ $$
 
 ≈ reflects a first-order Taylor expansion, which holds well when speed is high relative to velocity noise ($s \gg \sigma_s$) but breaks down near zero velocity.
 
+Note: The scaling simplifies to $\frac{1}{s}$.
+
 
 
 ### Summary
@@ -244,4 +248,8 @@ Some notes about course accuracy (cAcc):
 
 - cAcc is the 1-sigma error estimate
 - cAcc units are degrees
-- cAcc scales with $\frac{1}{s^2}$
+- cAcc scales with $\frac{1}{s}$
+
+General notes:
+
+- To prevent `DivisionByZero` or `NaN` errors when speed approaches zero ($s \approx 0$), receivers often have a low-speed fallback (such as clamping uncertainty or outputting a default value for `cAcc`).
