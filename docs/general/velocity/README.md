@@ -159,7 +159,7 @@ $$
 \sigma_s \approx \frac{1}{s} \cdot
 \sqrt{v_{n}^2 \sigma_{n}^2 +
 v_{e}^2 \sigma_{e}^2 +
-2v_{n}v_{E} \sigma_{ne}}
+2v_{n}v_{e} \sigma_{ne}}
 $$
 
 ≈ reflects a first-order Taylor expansion, which holds well when speed is high relative to velocity noise ($s \gg \sigma_s$) but breaks down near zero velocity.
@@ -235,8 +235,8 @@ $$
 
 Some notes which summarise sAcc and cAcc:
 
-- sAcc and cAcc are both 1-sigma estimates (i.e. 68% confidence)
-- The units are m/s for $\sigma_{s}$ and degrees for $\sigma_{\psi,\text{deg}}$
-- sAcc is specific to 2D speed, not 3D speed
-- sAcc scales with $\frac{1}{s}$ while cAcc scales with $\frac{1}{s^2}$.
+- sAcc and cAcc are both 1-sigma estimates
+- sAcc units are m/s and cAcc units are degrees
+- sAcc relates specifically to SOG, not 3D speed
+- sAcc scales with $\frac{1}{s}$ and cAcc scales with $\frac{1}{s^2}$.
 
