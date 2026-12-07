@@ -231,7 +231,7 @@ $$
 
 ≈ reflects a first-order Taylor expansion, which holds well when speed is high relative to velocity noise ($s \gg \sigma_s$) but breaks down near zero velocity.
 
-Note: The scaling simplifies to $\frac{1}{s}$.
+Note: The scaling of cAcc simplifies to $\frac{1}{s}$ meaning that it will be elevated at lower speeds.
 
 
 
@@ -242,13 +242,13 @@ Some notes about speed accuracy (sAcc):
 - sAcc relates to SOG, not 3D speed
 - sAcc is the 1-sigma error estimate
 - sAcc units are m/s
-- sAcc scales with $\frac{1}{s}$
+- sAcc is not elevated at lower speeds
 
 Some notes about course accuracy (cAcc):
 
 - cAcc is the 1-sigma error estimate
 - cAcc units are degrees
-- cAcc scales with $\frac{1}{s}$
+- cAcc will be elevated at lower speeds
 
 General notes:
 
