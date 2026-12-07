@@ -22,6 +22,16 @@ Measures such as Speed Over Ground (SOG) and Couse Over Ground (COG) are calcula
 
 
 
+### Motivation
+
+This aim of this page is to document how SOG, COG, sAcc, and hAcc are calculated within a typical GNSS receiver.
+
+All of the calculations on this page have been verified against the u-blox M10 using `UBX-NAV-PVT` and `UBX-NAV-COV`.
+
+The verification was done in Excel and the workbook is available for [download](SYRAC_E2_2026-12-05_19-20.xlsx).
+
+
+
 ### Notation and Coordinate Frame
 
 The velocity vector ($\mathbf{v}$) contains the individual velocity components:
@@ -216,14 +226,6 @@ $$
 $$
 
 ≈ reflects a first-order Taylor expansion, which holds well when speed is high relative to velocity noise ($s \gg \sigma_s$) but breaks down near zero velocity.
-
-
-
-### Verification
-
-The calculations on this page have been verified against the u-blox M10 by logging `UBX-NAV-PVT` and `UBX-NAV-COV`.
-
-The calculation were test in Excel and the workbook is available for [download](SYRAC_E2_2026-12-05_19-20.xlsx).
 
 
 
