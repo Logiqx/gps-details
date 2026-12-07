@@ -6,9 +6,10 @@ This repository contains information and observations relating to specific GPS /
 
 ### Background
 
-- [FIT fields](general/fit/README.md) - useful metadata, 14 Dec 2024
-- [Sampling rates and aliasing](general/aliasing/README.md) - topics including the Nyquist theorem, 22 Sep 2024
+- [FIT fields](general/fit/README.md) - useful metadata in FIT files from Garmin and COROS, 14 Dec 2024
 - [GNSS Timestamps](general/timestamps/README.md) - provisional overview of clock drift and bias, 14 Aug 2026
+- [Sampling Rates and Aliasing](general/aliasing/README.md) - quick overview of sampling rates, aliasing, and the Nyquist theorem, 22 Sep 2024
+- [SOG, COG, sAcc, cAcc](general/velocity/README.md) - 7 Dec 2026
 
 
 
