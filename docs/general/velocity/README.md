@@ -97,7 +97,7 @@ $$
 \psi_{\text{deg}} = \psi \cdot \frac{180^\circ}{\pi}
 $$
 
-Receivers typically normalise results to $[0^\circ, 360^\circ]$ by adding $2\pi$ (or $360^{\circ}$) when $\psi < 0$.
+Receivers typically normalise results by adding $2\pi$ (or $360^{\circ}$) when $\psi < 0$.
 
 
 
@@ -259,6 +259,7 @@ Some notes about speed accuracy (sAcc):
 
 Some notes about course accuracy (cAcc):
 
+- cAcc is called headAcc by u-blox
 - cAcc is the 1-sigma error estimate
 - cAcc units are a scaled integer (degrees \* 1e-5)
 - cAcc will be elevated at lower speeds
