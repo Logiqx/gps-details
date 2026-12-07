@@ -94,7 +94,7 @@ It is worth noting that the parameters for atan2 can vary on different platforms
 
 The value of $\psi$ uses radians but can easily be converted to degrees:
 $$
-\psi_{\text{deg}} = \psi \times \frac{180^\circ}{\pi}
+\psi_{\text{deg}} = \psi \cdot \frac{180^\circ}{\pi}
 $$
 
 Receivers typically normalise results to $[0^\circ, 360^\circ]$ by adding $2\pi$ (or $360^{\circ}$) when $\psi < 0$.
@@ -236,13 +236,13 @@ Note: The scaling of heading accuracy simplifies to $\frac{1}{s}$ meaning that i
 The test data from the u-blox M10 appears to show that sAcc is reporting the 3D speed accuracy.
 
 $$
-s = \sqrt{v_{n}^2 + v_{e}^2 + v_{d}^2}
+s_\text{3D} = \sqrt{v_{n}^2 + v_{e}^2 + v_{d}^2}
 $$
 
 The 3D Jacobian fits sAcc in the test data better than the 2D formula described earlier in this document.
 
 $$
-\sigma_{s} \approx \frac{1}{s}\sqrt{v_{n}^{2}\sigma _{v_{n}}^{2}+v_{e}^{2}\sigma _{v_{e}}^{2}+v_{d}^{2}\sigma _{v_{d}}^{2}+2v_{n}v_{e}\sigma _{v_{n}v_{e}}+2v_{n}v_{d}\sigma _{v_{n}v_{d}}+2v_{e}v_{d}\sigma _{v_{e}v_{d}})}
+\sigma_{s_\text{3D}} \approx \frac{1}{s_\text{3D}}\sqrt{v_{n}^{2}\sigma _{v_{n}}^{2}+v_{e}^{2}\sigma _{v_{e}}^{2}+v_{d}^{2}\sigma _{v_{d}}^{2}+2v_{n}v_{e}\sigma _{v_{n}v_{e}}+2v_{n}v_{d}\sigma _{v_{n}v_{d}}+2v_{e}v_{d}\sigma _{v_{e}v_{d}})}
 $$
 
 However, 2D speed accuracy and 3D speed accuracy are near-identical when there is no significant vertical velocity component, and it makes little to no difference for sports such as speed sailing.
@@ -255,12 +255,12 @@ Some notes about speed accuracy (sAcc):
 
 - sAcc relates to 3D speed for u-blox
 - sAcc is the 1-sigma error estimate
-- sAcc units are m/s
+- sAcc units are a scaled integer (mm/s)
 
 Some notes about course accuracy (cAcc):
 
 - cAcc is the 1-sigma error estimate
-- cAcc units are degrees
+- cAcc units are a scaled integer (degrees \* 1e-5)
 - cAcc will be elevated at lower speeds
 
 General notes:
