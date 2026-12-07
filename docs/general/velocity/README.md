@@ -17,6 +17,7 @@ These are subsequently translated into the following:
 
 - Position is converted to latitude, longitude, and height
 - Velocity is converted to North, East, Down (NED) components (${v_n}, {v_e}, {v_d}$)
+- Covariance matrices for position and velocity are rotated from ECEF to NED
 
 Measures such as Speed Over Ground (SOG) and Course Over Ground (COG) are calculated from the NED components.
 
@@ -30,7 +31,7 @@ All of the calculations on this page have been verified against the u-blox M10 u
 
 This answers questions such as whether sAcc and cAcc are 1-sigma, and whether sAcc relates to 2D or 3D speed.
 
-All of the verification was done in Excel and the workbook is available for [download](SYRAC_E2_2026-12-05_19-20.xlsx).
+All of the verification was done in Excel and the workbook is available for download via this [link](SYRAC_E2_2026-12-05_19-20.xlsx).
 
 
 
@@ -94,6 +95,8 @@ The value of $\psi$ uses radians but can easily be converted to degrees:
 $$
 \psi_{\text{deg}} = \psi \times \frac{180^\circ}{\pi}
 $$
+
+Receivers typically normalise results to [$0^\circ, 360^\circ] by adding $2\pi$ (or $360^{\circ}$) when $\psi < 0$.
 
 
 
@@ -215,7 +218,7 @@ $$
 + v_{n}^{2}\sigma_{v_{e}}^{2} - 2v_{n}v_{e}\sigma_{v_{n}v_{e}}}
 $$
 
-The value of ($\sigma_{\psi}$) uses radians but can easily be converted to degrees:
+The value of $\sigma_{\psi}$ uses radians but can easily be converted to degrees:
 
 $$
 \sigma_{\psi,\text{deg}} = \sigma_\psi \cdot \frac{180^\circ}{\pi}
@@ -227,12 +230,18 @@ Note: The scaling of heading accuracy simplifies to $\frac{1}{s}$ meaning that i
 
 
 
-### sAcc - 2D or 3D
+### 2D vs 3D
 
-The test data appears to show that sAcc in u-blox chipsets reports the 3D speed accuracy. The 3D Jacobian derivation fits sAcc in the u-blox data much better than the 2D formula described earlier in this document.
+The test data from the u-blox M10 appears to show that sAcc is reporting the 3D speed accuracy.
 
 $$
-\sigma _{s} \approx \frac{1}{s}\sqrt{v_{n}^{2}\sigma _{v_{n}}^{2}+v_{e}^{2}\sigma _{v_{e}}^{2}+v_{d}^{2}\sigma _{v_{d}}^{2}+2v_{n}v_{e}\sigma _{v_{n}v_{e}}+2v_{n}v_{d}\sigma _{v_{n}v_{d}}+2v_{e}v_{d}\sigma _{v_{e}v_{d}})}
+s = \sqrt{v_{n}^2 + v_{e}^2 + v_{d}^2}
+$$
+
+The 3D Jacobian fits sAcc in the test data better than the 2D formula described earlier in this document.
+
+$$
+\sigma_{s} \approx \frac{1}{s}\sqrt{v_{n}^{2}\sigma _{v_{n}}^{2}+v_{e}^{2}\sigma _{v_{e}}^{2}+v_{d}^{2}\sigma _{v_{d}}^{2}+2v_{n}v_{e}\sigma _{v_{n}v_{e}}+2v_{n}v_{d}\sigma _{v_{n}v_{d}}+2v_{e}v_{d}\sigma _{v_{e}v_{d}})}
 $$
 
 However, 2D speed accuracy and 3D speed accuracy are near-identical when there is no significant vertical velocity component, and it makes little to no difference for sports such as speed sailing.
@@ -246,7 +255,6 @@ Some notes about speed accuracy (sAcc):
 - sAcc relates to 3D speed for u-blox
 - sAcc is the 1-sigma error estimate
 - sAcc units are m/s
-- sAcc is not elevated at lower speeds
 
 Some notes about course accuracy (cAcc):
 
