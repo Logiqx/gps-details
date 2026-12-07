@@ -161,7 +161,7 @@ Note: The speed terms cancel such that speed uncertainty is independent of speed
 
 
 
-### Course Accuracy (cAcc)
+### Course Accuracy
 
 The Jacobian vector ($\mathrm{J}_\psi$) contains the partial derivatives of heading ($\psi$) with respect to each velocity component:
 
@@ -223,19 +223,19 @@ $$
 
 ≈ reflects a first-order Taylor expansion, which holds well when speed is high relative to velocity noise ($s \gg \sigma_s$) but breaks down near zero velocity.
 
-Note: The scaling of cAcc simplifies to $\frac{1}{s}$ meaning that it will be elevated at lower speeds.
+Note: The scaling of heading accuracy simplifies to $\frac{1}{s}$ meaning that it will be elevated at lower speeds.
 
 
 
-### 2D or 3D
+### sAcc - 2D or 3D
 
-The test data appeared to show that u-blox chipsets use sAcc to report 3D speed accuracy. The 3D Jacobian derivation for sAcc fits the test data much better than the 2D formula described in this document.
+The test data appears to show that sAcc in u-blox chipsets reports the 3D speed accuracy. The 3D Jacobian derivation for sAcc fits the test data much better than the 2D formula described in this document.
 
 However, 2D speed accuracy and 3D speed accuracy are near-identical when there is no significant vertical velocity component, and it makes little to no difference for sports such as speed sailing.
 
 
 
-### Summary
+### Summary of sAcc and cAcc
 
 Some notes about speed accuracy (sAcc):
 
