@@ -229,7 +229,11 @@ Note: The scaling of heading accuracy simplifies to $\frac{1}{s}$ meaning that i
 
 ### sAcc - 2D or 3D
 
-The test data appears to show that sAcc in u-blox chipsets reports the 3D speed accuracy. The 3D Jacobian derivation for sAcc fits the test data much better than the 2D formula described in this document.
+The test data appears to show that sAcc in u-blox chipsets reports the 3D speed accuracy. The 3D Jacobian derivation fits sAcc in the u-blox data much better than the 2D formula described earlier in this document.
+
+$$
+\sigma _{s} \approx \frac{1}{s}\sqrt{v_{n}^{2}\sigma _{v_{n}}^{2}+v_{e}^{2}\sigma _{v_{e}}^{2}+v_{d}^{2}\sigma _{v_{d}}^{2}+2v_{n}v_{e}\sigma _{v_{n}v_{e}}+2v_{n}v_{d}\sigma _{v_{n}v_{d}}+2v_{e}v_{d}\sigma _{v_{e}v_{d}})}
+$$
 
 However, 2D speed accuracy and 3D speed accuracy are near-identical when there is no significant vertical velocity component, and it makes little to no difference for sports such as speed sailing.
 
