@@ -25,13 +25,11 @@ Measures such as Speed Over Ground (SOG) and Course Over Ground (COG) are calcul
 
 ### Motivation
 
-The calculations on this page illustrate how SOG, COG, sAcc, and cAcc are calculated within a typical GNSS receiver.
+The calculations on this page illustrate how SOG, COG, sAcc, and cAcc are calculated within a typical GNSS receiver. The u-blox chipsets use the names `gSpeed`+ `headMot`+ `sAcc` + `headAcc` in messages such as `UBX-NAV-PVT` and `UBX-VEL-NED`.
 
-All of the calculations on this page have been verified against the u-blox M10 using `UBX-NAV-PVT` and `UBX-NAV-COV`.
+All of the calculations on this page have been verified against the u-blox M10 using `UBX-NAV-PVT` and `UBX-NAV-COV`. It is worth noting that`UBX-NAV-PVT` contains `gSpeed` which is 2D, and `velN` + `velE` + `velD` which can be used to determine 3D speed.
 
-This answers questions such as whether sAcc and cAcc are 1-sigma, and whether sAcc relates to 2D or 3D speed.
-
-All of the verification was done in Excel and the workbook is available for download via this [link](SYRAC_E2_2026-12-05_19-20.xlsx).
+This has answered questions such as whether `sAcc` and `headAcc` are 1-sigma, and whether `sAcc` relates to `gSpeed` (2D) or `speed` (3D) in `UBX-VEL-NED`. All of the verification was done in Excel and the workbook is available for download via this [link](SYRAC_E2_2026-12-05_19-20.xlsx).
 
 
 
@@ -90,7 +88,7 @@ $$
 \psi = \mathrm{atan2}\>(v_{e},v_{n})
 $$
 
-It is worth noting that the parameters for atan2 can vary on different platforms. This example works in Python.
+It is worth noting that the parameters for $\mathrm{atan2}$ can vary on different platforms. This example works in Python.
 
 The value of $\psi$ uses radians but can easily be converted to degrees:
 $$
@@ -159,7 +157,7 @@ v_{e}^2 \sigma_{v_{e}}^2 +
 2v_{n}v_{e} \sigma_{v_{n}v_{e}}}
 $$
 
-≈ reflects a first-order Taylor expansion, which holds well when speed is high relative to velocity noise ($s \gg \sigma_s$) but breaks down near zero velocity.
+$\approx$ reflects a first-order Taylor expansion, which holds well when speed is high relative to velocity noise ($s \gg \sigma_s$) but breaks down near zero velocity.
 
 Note: The speed terms cancel such that speed uncertainty is independent of speed $s^{0}$ assuming constant velocity covariance.
 
@@ -225,7 +223,7 @@ $$
 \sigma_{\psi,\text{deg}} = \sigma_\psi \cdot \frac{180^\circ}{\pi}
 $$
 
-≈ reflects a first-order Taylor expansion, which holds well when speed is high relative to velocity noise ($s \gg \sigma_s$) but breaks down near zero velocity.
+$\approx$ reflects a first-order Taylor expansion, which holds well when speed is high relative to velocity noise ($s \gg \sigma_s$) but breaks down near zero velocity.
 
 Note: The scaling of heading accuracy simplifies to $\frac{1}{s}$ meaning that it will be elevated at lower speeds.
 
@@ -242,7 +240,7 @@ $$
 The 3D Jacobian fits sAcc in the test data better than the 2D formula described earlier in this document.
 
 $$
-\sigma_{s_\text{3D}} \approx \frac{1}{s_\text{3D}}\sqrt{v_{n}^{2}\sigma _{v_{n}}^{2}+v_{e}^{2}\sigma _{v_{e}}^{2}+v_{d}^{2}\sigma _{v_{d}}^{2}+2v_{n}v_{e}\sigma _{v_{n}v_{e}}+2v_{n}v_{d}\sigma _{v_{n}v_{d}}+2v_{e}v_{d}\sigma _{v_{e}v_{d}})}
+\sigma_{s_\text{3D}} \approx \frac{1}{s_\text{3D}}\sqrt{v_{n}^{2}\sigma _{v_{n}}^{2}+v_{e}^{2}\sigma _{v_{e}}^{2}+v_{d}^{2}\sigma _{v_{d}}^{2}+2v_{n}v_{e}\sigma _{v_{n}v_{e}}+2v_{n}v_{d}\sigma _{v_{n}v_{d}}+2v_{e}v_{d}\sigma _{v_{e}v_{d}}}
 $$
 
 However, 2D speed accuracy and 3D speed accuracy are near-identical when there is no significant vertical velocity component, and it makes little to no difference for sports such as speed sailing.
@@ -255,13 +253,13 @@ Some notes about speed accuracy (sAcc):
 
 - sAcc relates to 3D speed for u-blox
 - sAcc is the 1-sigma error estimate
-- sAcc units are a scaled integer (mm/s)
+- sAcc is an integer (mm/s)
 
 Some notes about course accuracy (cAcc):
 
 - cAcc is called headAcc by u-blox
 - cAcc is the 1-sigma error estimate
-- cAcc units are a scaled integer (degrees \* 1e-5)
+- cAcc is a scaled integer (degrees \* 1e-5)
 - cAcc will be elevated at lower speeds
 
 General notes:
