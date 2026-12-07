@@ -27,7 +27,7 @@ Measures such as Speed Over Ground (SOG) and Couse Over Ground (COG) are calcula
 The velocity vector ($\{v}$) contains the individual velocity components:
 
 $$
-\mathbf{v} = \begin{bmatrix} v_{n} \\ v_{e} \\ v_{d} \end{bmatrix}
+\{v} = \begin{bmatrix} v_{n} \\ v_{e} \\ v_{d} \end{bmatrix}
 $$
 
 The velocity covariance matrix ($\mathrm{P}_v$) represents uncertainties in the velocity components:
