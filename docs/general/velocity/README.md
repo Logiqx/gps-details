@@ -67,14 +67,7 @@ $$
 \sigma_{v_{e}v_{n}} & \sigma_{v_{e}}^{2}\end{matrix}\right]
 $$
 
-The velocity vector and covariance matrix can be used to calculate the following:
-
-- Speed Over Ground (SOG)
-- Course Over Ground (COG)
-- Speed Accuracy (sAcc)
-- Course Accuracy (cAcc)
-
-The remainder of this document will describe all of the calculations.
+The remainder of this document will describe all of the calculations for the 2D measures.
 
 
 
@@ -104,7 +97,7 @@ $$
 
 
 
-### Speed Accuracy (sAcc)
+### Horizontal Speed Accuracy
 
 The Jacobian vector ($\mathrm{J}_s$) contains the partial derivatives of speed ($s$) with respect to each velocity component:
 
@@ -235,11 +228,19 @@ Note: The scaling of cAcc simplifies to $\frac{1}{s}$ meaning that it will be el
 
 
 
+### 2D or 3D
+
+The test data appeared to show that u-blox chipsets use sAcc to report 3D speed accuracy. The 3D Jacobian derivation for sAcc fits the test data much better than the 2D formula described in this document.
+
+However, 2D speed accuracy and 3D speed accuracy are near-identical when there is no significant vertical velocity component, and it makes little to no difference for sports such as speed sailing.
+
+
+
 ### Summary
 
 Some notes about speed accuracy (sAcc):
 
-- sAcc relates to SOG, not 3D speed
+- sAcc relates to 3D speed for u-blox
 - sAcc is the 1-sigma error estimate
 - sAcc units are m/s
 - sAcc is not elevated at lower speeds
