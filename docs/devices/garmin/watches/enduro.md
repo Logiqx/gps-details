@@ -10,26 +10,18 @@ The various models are listed in reverse-chronological order. The release dates 
 
 
 
-### TBC
-
-The Enduro 4 was released after the [fēnix 9](fenix.md) but built on the same hardware platform. The Enduro 4 is akin to the fēnix 9 51 mm Solar, but with longer battery life.
-
-| Model                       | Released   | Product | Chipset | CIQ | APPro | References |
-| --------------------------- | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
-| Enduro 4 | 2026-10 | 5169 | TBC | 6.0 | Y |  |
-
-
-
-
 ### Synaptics
 
 The Enduro 3 was released at the same time as the [fēnix 8](fenix.md) and built on the same hardware platform. The Enduro 3 is akin to the fēnix 8 51 mm Solar Sapphire, but with longer battery life.
 
+The F-Tipi [teardown](https://www.f-blog.info/garmin-fenix-9-pro-inreach-solar-on-operating-table-a-k-a-teardownvideo/) of the Garmin fēnix 9 Pro inReach, Solar, 51mm contains the SYN4778. The Enduro 4 almost certainly uses the SYN4778, just like the fēnix 8, fēnix 8 Pro, fēnix 9 and fēnix 9 Pro.
+
 | Model                       | Released   | Product | Chipset | CIQ | APPro | References |
 | --------------------------- | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| Enduro 4 | 2026-10 | 5169 | SYN4778 | 6.0 | Y | The F-Tipi [teardown](https://www.f-blog.info/garmin-fenix-9-pro-inreach-solar-on-operating-table-a-k-a-teardownvideo/) of the fēnix 9 Pro |
 | Enduro 3 | 2024-08 | 4575 | SYN4778 | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-04413) + Giteki [teardown](https://fccid.io/giteki/201-240185) |
 
-Additional about the [Synaptics](../../../chipsets/synaptics/README.md) chipsets are available on another page.
+Additional notes about the [Synaptics](../../../chipsets/synaptics/README.md) chipsets are available on another page.
 
 
 

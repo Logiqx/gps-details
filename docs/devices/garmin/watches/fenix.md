@@ -10,25 +10,22 @@ The various models are listed in reverse-chronological order. The release dates 
 
 
 
-### TBC
-
-| Model                       | Released   | Product | Chipset | CIQ | APPro | References |
-| --------------------------- | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
-| fēnix 9 Pro - 51 mm, Solar | 2026-08 | 4956 | TBC | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-A5172) + Giteki [teardown](https://fccid.io/giteki/201-260428) |
-| fēnix 9 Pro - 47 mm, Solar | 2026-08 | 4955 | TBC | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-A5170) + Giteki [teardown](https://fccid.io/giteki/201-260425) |
-| fēnix 9 Pro - 51 mm | 2026-08 | 4954 | TBC | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-A5171) + Giteki [teardown](https://fccid.io/giteki/201-260423) |
-| fēnix 9 Pro - 47 mm | 2026-08 | 4953 | TBC | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-A5169) + Giteki [teardown](https://fccid.io/giteki/201-260421) |
-| fēnix 9 Pro - 43 mm | 2026-08 | 4952 | TBC | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-05168) + Giteki [teardown](https://fccid.io/giteki/201-260420) |
-| fēnix 9 - 51 mm | 2026-08 | 5134 | TBC | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-05420) + Giteki [teardown](https://fccid.io/giteki/201-260432) |
-| fēnix 9 - 47 mm | 2026-08 | 5134 | TBC | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-05419) + Giteki [teardown](https://fccid.io/giteki/201-260431) |
-| fēnix 9 - 43 mm | 2026-08 | 5133 | TBC | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-05418) + Giteki [teardown](https://fccid.io/giteki/201-260430) |
-
-
-
 ### Synaptics
 
+The F-Tipi [teardown](https://www.f-blog.info/garmin-fenix-9-pro-inreach-solar-on-operating-table-a-k-a-teardownvideo/) shows the SYN4778 inside the Garmin fēnix 9 Pro inReach, Solar, 51mm.
+
+The whole fēnix 9 + fēnix 9 Pro line-up almost certainly use the SYN4778, just like the fēnix 8 and fēnix 8 Pro.
+
 | Model                       | Released   | Product | Chipset | CIQ | APPro | References |
 | --------------------------- | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| fēnix 9 Pro - 51 mm, Solar | 2026-08 | 4956 | SYN4778 | 6.0 | Y | F-Tipi [teardown](https://www.f-blog.info/garmin-fenix-9-pro-inreach-solar-on-operating-table-a-k-a-teardownvideo/) + FCC [teardown](https://fccid.io/IPH-A5172) + Giteki [teardown](https://fccid.io/giteki/201-260428) |
+| fēnix 9 Pro - 47 mm, Solar | 2026-08 | 4955 | SYN4778 | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-A5170) + Giteki [teardown](https://fccid.io/giteki/201-260425) |
+| fēnix 9 Pro - 51 mm | 2026-08 | 4954 | SYN4778 | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-A5171) + Giteki [teardown](https://fccid.io/giteki/201-260423) |
+| fēnix 9 Pro - 47 mm | 2026-08 | 4953 | SYN4778 | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-A5169) + Giteki [teardown](https://fccid.io/giteki/201-260421) |
+| fēnix 9 Pro - 43 mm | 2026-08 | 4952 | SYN4778 | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-05168) + Giteki [teardown](https://fccid.io/giteki/201-260420) |
+| fēnix 9 - 51 mm | 2026-08 | 5134 | SYN4778 | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-05420) + Giteki [teardown](https://fccid.io/giteki/201-260432) |
+| fēnix 9 - 47 mm | 2026-08 | 5134 | SYN4778 | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-05419) + Giteki [teardown](https://fccid.io/giteki/201-260431) |
+| fēnix 9 - 43 mm | 2026-08 | 5133 | SYN4778 | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-05418) + Giteki [teardown](https://fccid.io/giteki/201-260430) |
 | fēnix 8 Pro - 51 mm, MicroLED | 2025-09 | 4631 | SYN4778 | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-05201) + Giteki [teardown](https://fccid.io/giteki/201-250522) |
 | fēnix 8 Pro - 51 mm, AMOLED | 2025-09 | 4631 | SYN4778 | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-05201) + Giteki [teardown](https://fccid.io/giteki/201-250522) |
 | fēnix 8 Pro - 47 mm, AMOLED | 2025-09 | 4631 | SYN4778 | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-04807) + Giteki [teardown](https://fccid.io/giteki/201-250474) |
@@ -38,7 +35,7 @@ The various models are listed in reverse-chronological order. The release dates 
 | fēnix 8 - 51 mm, Solar Sapphire | 2024-08 | 4533 | SYN4778 | 6.0 | Y | F Tipi [teardown](http://www.f-blog.info/garmin-fenix-8-review-but-only-the-internals/) + FCC [teardown](https://fccid.io/IPH-04862) + Giteki [teardown](https://fccid.io/giteki/201-240471) |
 | fēnix 8 - 47 mm, Solar Sapphire | 2024-08 | 4532 | SYN4778 | 6.0 | Y | FCC [teardown](https://fccid.io/IPH-04861) + Giteki [teardown](https://fccid.io/giteki/201-240417) |
 
-Additional about the [Synaptics](../../../chipsets/synaptics/README.md) chipsets are available on another page.
+Additional notes about the [Synaptics](../../../chipsets/synaptics/README.md) chipsets are available on another page.
 
 
 

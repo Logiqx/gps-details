@@ -26,8 +26,8 @@ Some brief notes about the GNSS chipsets in Garmin watches since 2024:
   - plus Enduro 3, Forerunner 570 + 970, fēnix 8 Pro, Instinct Crossover AMOLED, and Venu 4
 - The vívoactive 6 introduced the Airoha AG3352 (single-band) in Apr 2025
   - plus Venu X1 (probably), Bounce 2, and Forerunner 70 + 170
-- The GNSS chipset of the fēnix 9, fēnix 9 Pro, and Enduro 4 is TBC
-  - It is not known whether they are Synaptics SYN4778, Airoha AG3365, or another brand
+- The GNSS chipset of the fēnix 9, fēnix 9 Pro, and Enduro 4 is unchanged
+  - F-Tipi [teardown](https://www.f-blog.info/garmin-fenix-9-pro-inreach-solar-on-operating-table-a-k-a-teardownvideo/) shows the SYN4778 in the Garmin fēnix 9 Pro inReach, Solar, 51mm
 
 A lot of this recent history is based on photos provided by the Federal Communications Commission ([FCC](https://fccid.io/IPH)).
 
@@ -46,8 +46,8 @@ A lot of this recent history is based on photos provided by the Federal Communic
 | 2025-09  | Venu 4                    |     Y      | SYN4778  | SYN4778 is clearly readable in Giteki photo                  |
 | 2025-09  | Bounce 2                  |     -      | AG3352  | AG3352B is clearly readable in FCC photo                     |
 | 2026-05  | Forerunner 70 + 170       |     -      | AG3352  | AG3352B is clearly readable in FCC photo of 170 Music        |
-| 2026-08  | fēnix 9 + fēnix 9 Pro     |     Y      |   TBC    | The FCC photos are not available yet <sup>[4]</sup>          |
-| 2026-10  | Enduro 4                  |     Y      |   TBC    | The FCC photos are not available yet <sup>[4]</sup>          |
+| 2026-08  | fēnix 9 + fēnix 9 Pro     |     Y      | SYN4778 | SYN4778 is clearly readable in F-Tipi photo <sup>[4]</sup> |
+| 2026-10  | Enduro 4                  |     Y      | SYN4778 | SYN4778 is almost certain like the fēnix 9 Pro <sup>[4]</sup> |
 
 Notes:
 
@@ -57,8 +57,8 @@ Notes:
    - The watch itself does not offer multi-band GNSS, despite the capabilities of the SYN4778
 5. The FCC photo for the fēnix 8 Pro (47 mm) shows a chip labelled 47782CX
    - The FCC photos of the fēnix 8 Pro (51 mm) clearly show the SYN4778
-6. The GNSS chipset of the fēnix 9, fēnix 9 Pro, and Enduro 4 is still TBC
-   - It is not known whether they use the Synaptics SYN4778, Airoha AG3365, or something else
+6. The GNSS chipset of the fēnix 9, fēnix 9 Pro, and Enduro 4 is the SYN4778
+   - The F-Tipi [teardown](https://www.f-blog.info/garmin-fenix-9-pro-inreach-solar-on-operating-table-a-k-a-teardownvideo/) shows the SYN4778 in the Garmin fēnix 9 Pro inReach, Solar, 51mm
 
 
 

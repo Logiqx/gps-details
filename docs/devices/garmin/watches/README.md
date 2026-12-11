@@ -28,9 +28,9 @@ All of these watches include native windsurfing / kiteboarding activities, but [
 
 | Series                  | Model                        | Brand     | Multi-Band | Recommended |
 | ----------------------- | ---------------------------- | :-------: | :--------: | :--------: |
-| [fēnix](fenix.md)       | fēnix 9 Pro - Solar          | TBC       |     Y      |      -      |
-|  | fēnix 9 Pro                  | TBC       |     Y      |      -      |
-|  | fēnix 9                      | TBC       |     Y      |      -      |
+| [fēnix](fenix.md)       | fēnix 9 Pro - Solar          | Synaptics |     Y      |      -      |
+|  | fēnix 9 Pro                  | Synaptics |     Y      |      -      |
+|  | fēnix 9                      | Synaptics |     Y      |      -      |
 |  | fēnix 8 Pro - MicroLED | Synaptics | Y | Y |
 |  | fēnix 8 Pro - AMOLED         | Synaptics |     Y      | Y |
 |                         | fēnix 8 - AMOLED             | Synaptics |     Y      | Y |
@@ -55,7 +55,7 @@ All of these watches include native windsurfing / kiteboarding activities, but [
 |                         | tactix 7 - AMOLED            | Airoha    |     Y      | Y |
 |                         | tactix 7 - Pro               | Airoha    |     -      | - |
 |                         | tactix 7                     | Airoha    |     -      | - |
-| [Enduro](enduro.md) | Enduro 4 | TBC | Y | - |
+| [Enduro](enduro.md) | Enduro 4 | Synaptics | Y | - |
 |          | Enduro 3       | Synaptics |     Y      | - |
 |                             | Enduro 2       | Airoha    |     Y      | - |
 | [D2](d2.md)             | D2 Mach 2 Pro                |    Synaptics    |     Y      |      -      |
