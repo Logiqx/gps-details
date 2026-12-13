@@ -31,7 +31,7 @@ This project is work in progress and new articles are added periodically.
 - [Persistence of speeds](persistence/README.md) - 29 Oct 2026
 - [Power Modes](power/README.md) - 29 Aug 2026
 - [Synaptics](synaptics/README.md) - 19 Jul 2026
-- [Static testing](testing/20250210-static/README.md) - 10 Feb 2025
+- [Static testing](testing/2025-02-10-static/README.md) - 10 Feb 2025
 - [PVT data](pvt/README.md) - 18 Jan 2025
 - [Filtering](filtering/README.md) - 18 Jan 2025
 - [GPS metadata](metadata/README.md) - 17 Jan 2025
