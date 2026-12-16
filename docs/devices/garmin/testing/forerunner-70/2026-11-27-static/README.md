@@ -1,4 +1,4 @@
-## Garmin Static Test - Airoha + Synaptics
+## Garmin Static Testing - Airoha + Synaptics
 
 Author: Michael George
 
