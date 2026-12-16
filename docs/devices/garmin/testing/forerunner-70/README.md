@@ -36,8 +36,8 @@ Each test has its own report which describes the process and includes photos.
 | Static testing - indoors                    | [2026-12-12](2026-12-12-indoors/README.md)             | Exceptional                                     |
 | Aliasing testing - walking                  | [2026-12-12](2026-12-12-aliasing/README.md)            | Suggests some filtering                         |
 | Dynamic testing - driving                   | [2026-12-13](2026-12-13-driving/README.md)             | Suggests some filtering                         |
-| Dynamic testing - windsurfing + windfoiling | [2026-12-09](2026-12-09-windsurfing/README.md) onwards | TODO - Decent, beating the fenix 8 Pro          |
-| Crash analysis                              | [2026-12-13](2026-12-13-crash/README.md) onwards       | TODO - Like all watches... slightly problematic |
+| Dynamic testing - windsurfing + windfoiling | [2026-12-09](2026-12-09-windsurfing/README.md) onwards | Decent, beating the fenix 8 Pro          |
+| Crash analysis                              | [2026-12-13](2026-12-13-crash/README.md) onwards       | Like all watches... slightly problematic |
 
 
 
