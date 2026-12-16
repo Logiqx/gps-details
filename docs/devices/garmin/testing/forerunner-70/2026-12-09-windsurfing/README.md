@@ -8,13 +8,15 @@ Date: 09 Dec 2026
 
 ### Introduction
 
-BLAH
+Actual windsurfing and windfoiling makes up the majority of any watch testing.
+
+This is an ongoing activity but results have been pulivshed after the first 6 sessions.
 
 
 
 ### Reviewing Individual Sessions
 
-Sessions are always recorded with two Mini Motions recording at 5 Hz and two watch.
+Sessions are always recorded with two Mini Motions as benchmark devices (recording at 5 Hz) and two Garmin watches. In these tests the Garmin watches are a fenix 8 Pro (Synaptics SYN4778) and Forerunner 70 (Airoha AG3352).
 
 Visually inspecting the data in GPS Speedreader often helps to identify issues that don't necessarily show up in the best results. It should be noted that the 1 second lag caused by Garmin's FIT implementation is not deemed to be an issue.
 
@@ -68,3 +70,5 @@ These conclusions are just interim and based on a very limited amount of real-wo
 ### Next Steps
 
 Keep testing an update the summary stats on this page periodically.
+
+Perhaps 3 more sessions before Christmas and then further testing in the new year!

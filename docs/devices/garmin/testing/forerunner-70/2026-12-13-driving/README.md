@@ -28,7 +28,7 @@ Two Motions were also recording at 5 Hz as benchmark devices.
 
 ### Results
 
-The fenix devices performed pretty well. They both captured the dynamics accurately, and the 1 second delya of the fenix 7 Pro is fairly common on Garmin watches. It is related to how records are saved to FIT files and not considered problematic.
+The fenix devices performed pretty well. They both captured the dynamics accurately, and the 1 second delay of the fenix 7 Pro is fairly common on Garmin watches. It is related to how records are saved to FIT files and not considered problematic.
 
 ![fenix](img/fenix.png)
 

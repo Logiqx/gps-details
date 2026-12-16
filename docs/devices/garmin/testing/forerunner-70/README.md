@@ -47,13 +47,13 @@ A quick summary of the observations, but readers are advised to read the individ
 
 - Very good static testing results
 - Exceptional results indoors
-- Some kind of filtering appears to be implemented on the Foerunner 70
+- Some kind of filtering appears to be implemented on the Forerunner 70
 - The Forerunner 70 appears to be more accurate on the water than the fenix 8 Pro
 - Distances from the Forerunner 70 generally seem to be a bit higher than the other devices
 
 
 
-### Conclusions
+### Interim Conclusions
 
 The Forerunner appears to perform pretty well on the water and especially good for a low budget.
 
@@ -67,7 +67,7 @@ A lot more testing needs to be done on the water but the framework is now in pla
 
 ### Next Steps
 
-Some outstanding activities:
+Further testing is required before drawing any final conclusions about the Forerunner 70.
 
-- The driving test needs to be repeated using a mode such as windsurf, kitesurf, waterski, or jetski
-- Continue the on-the-water testing and update the summary statistics which compare the fenix 8 Pro and Forerunner 170
+- The driving test needs to be repeated using an activity such as windsurf, kitesurf, waterski, or jetski
+- Further on-the-water testing and updated summary statistics to compare the fenix 8 Pro and Forerunner 170
