@@ -13,7 +13,7 @@ Proprietary Airoha (`$PAIR`) commands were considered in respect to [COROS smoot
 Some of the most important / relevant commands are listed on this page, including the following:
 
 - Accuracy Estimates
-- Activity Modes
+- Navigation Modes
 - Fix Rate
 - Power Saving Modes
 - Other Settings
@@ -35,7 +35,7 @@ Quectel also provide the following proprietary command on their Airoha GNSS modu
 
 
 
-### Activity Modes
+### Navigation Modes
 
 Airoha provide a number of activity modes which have different dynamic models, filters and limits.
 
