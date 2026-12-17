@@ -107,9 +107,9 @@ The following commands can be used to enable / disable the power saving modes:
 
 - `$PAIR680` PAIR_GLP_ENABLE - only applies to fitness navigation mode at 1 Hz with GPS only
 - `$PAIR690` PAIR_PERIODIC_SET_MODE - designed for asset tracking, livestock monitoring, etc
-- `$PAIR700` PAIR_ULP_ENABLE - only applies to fitness navigation mode at 1 Hz, not periodic mode
-- `$PAIR710` PAIR_ADP_L5_ENABLE - only applies to fitness navigation mode at 1 Hz, not periodic mode
-- `$PAIR720` PAIR_DTM_ENABLE - reduces position updates every 2, 5, or 10 seconds
+- `$PAIR700` PAIR_ULP_ENABLE - only applies to fitness navigation mode at 1 Hz
+- `$PAIR710` PAIR_ADP_L5_ENABLE - only applies to fitness navigation mode at 1 Hz
+- `$PAIR720` PAIR_DTM_ENABLE - reduces position updates to every 2, 5, or 10 seconds
 - `$PAIR730` PAIR_FLP_ENABLE - only applies to fitness navigation mode at 1 Hz
 - `$PAIR732` PAIR_ALP_ENABLE - only applies to normal and fitness navigation modes
 
