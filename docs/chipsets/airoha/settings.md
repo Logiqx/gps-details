@@ -1,4 +1,4 @@
-### Airoha GNSS Settings
+### Proprietary Airoha (PAIR) Commands
 
 Author: Michael George
 
@@ -8,10 +8,11 @@ Date: 17 Dec 2026
 
 ### Overview
 
-I first investigated Airoha commands when investigating [COROS smoothing](../../devices/coros/smoothing/update.md) in Aug 2024.
+I first investigated Proprietary Airoha (`$PAIR`) commands when investigating the [COROS smoothing](../../devices/coros/smoothing/update.md) and testing the [Forerunner 255](../../devices/garmin/review/airoha.md) in 2024.
 
-Topics on this page include:
+Some of the most important / relevant commands are listed on this page. Topics include:
 
+- Accuracy Estimates
 - Activity Modes
 - Fix Rate
 - Power Saving Modes
@@ -21,30 +22,43 @@ I have copied some of the original content from the COROS investigation, and inc
 
 
 
+### Accuracy Estimates
+
+The following commands can be used to get 3D accuracy estimates from Airoha chipsets:
+
+- `$PAIR030` PAIR_COMMON_GET_POS_XYZ includes 1-sigma accuracy estimate in meters
+- `$PAIR031` PAIR_COMMON_GET_VEL_XYZ includes 1-sigma accuracy estimate in (m/s)
+
+Quectel also provide the following proprietary command on their Airoha GNSS modules:
+
+- `$PQTMVEL` includes estimate of 2D speed accuracy, 3D speed accuracy, and heading accuracy
+
+
+
 ### Activity Modes
 
 Airoha provide a number of activity modes which have different dynamic models, filters and limits.
 
-The navigation mode is set by the following proprietary Airoha (PAIR) command:
+The navigation mode is set by the following command:
 
-- 080 PAIR_COMMON_SET_NAVIGATION_MODE
+- $PAIR080 PAIR_COMMON_SET_NAVIGATION_MODE
 
 The table below is a brief summary:
 
-|      | Name       | Max Altitude (m) | Max Speed (m/s) |
-| ---- | ---------- | ---------------- | --------------- |
-| 0    | Normal     | 10000            | 100             |
-| 1    | Fitness    | 10000            | 30              |
-| 2    | Aviation   | 10000            | ?               |
-| 3    | Balloon    | 80000            | ?               |
-| 4    | Stationary | 10000            | 10              |
-| 5    | Drone      | 10000            | 30              |
-| 6    | ?          | ?                | ?               |
-| 7    | Swimming   | 10000            | 10              |
-| 8    | ?          | ?                | ?               |
-| 9    | Bike       | 10000            | 30              |
+|      |    Name    | Max Altitude (m) | Max Speed (m/s) |
+| :--: | :--------: | :--------------: | :-------------: |
+|  0   |   Normal   |      10000       |       100       |
+|  1   |  Fitness   |      10000       |       30        |
+|  2   |  Aviation  |      10000       |        ?        |
+|  3   |  Balloon   |      80000       |        ?        |
+|  4   | Stationary |      10000       |       10        |
+|  5   |   Drone    |      10000       |       30        |
+|  6   |     -      |        -         |        -        |
+|  7   |  Swimming  |      10000       |       10        |
+|  8   |     -      |        -         |        -        |
+|  9   |    Bike    |      10000       |       30        |
 
-Locosys say the default is "fitness", but the best for speed sailing would almost certainly be "normal".
+Locosys say the default is "fitness", but the best for speed sailing would almost certainly be "normal" or perhaps "bike".
 
 
 
@@ -62,12 +76,18 @@ This is well understood and explained by the Nyquist theorem, but it is interest
 
 The fix rate (and NMEA output rate) are set by the following proprietary Airoha (PAIR) commands:
 
-- 050 PAIR_COMMON_SET_FIX_RATE - default = 1000 ms
-- 062 PAIR_COMMON_SET_NMEA_OUTPUT_RATE - default = every 1 fix, range = 0 to 20
+- `$PAIR050` PAIR_COMMON_SET_FIX_RATE - default = 1000 ms
+- `$PAIR062` PAIR_COMMON_SET_NMEA_OUTPUT_RATE - default = every 1 fix, range = 0 to 20
 
 
 
 ### Power Saving Modes
+
+Power saving options are attractive for sports such as running and cycling but they are unnecessary for windsurfing / speedsurfing. Power saving comes at the expense of data quality which in most sports is not hugely important, but for a sport that measures performance using instantaneous top speeds, power saving is highly undesirable.
+
+The speedsurfing community have long been aware that low power settings can significantly impact GPS accuracy. A blog [post](https://boardsurfr.blogspot.com/2014/07/low-power-is-bad.html) by the author of the [GPS Speedreader](https://github.com/prichterich/GPS-Speedreader/) discussed this topic back in 2014. An overview of power saving on the AG3335M is on the Airoha website:
+
+- [Low Power Dual-frequency Multi-constellation GNSS Receiver Designed for Wearable Applications (AG3335 Series) [ION GNSS+ 2022]](https://www.airoha.com/products/p/VXKPfHI9iDCvsRWN).
 
 Airoha chipsets provide a number of different power saving modes:
 
@@ -79,19 +99,15 @@ Airoha chipsets provide a number of different power saving modes:
 - Fitness Low Power (FLP)
 - Adaptive Low Power (ALP)
 
-Power saving options are attractive for sports such as running and cycling but they are unnecessary for windsurfing / speedsurfing. Power saving comes at the expense of data quality which in most sports is not hugely important, but for a sport that measures performance using instantaneous top speeds, power saving is highly undesirable.
+The following commands can be used to enable / disable the power saving modes:
 
-The speedsurfing community have long been aware that low power settings can significantly impact GPS accuracy. A blog [post](https://boardsurfr.blogspot.com/2014/07/low-power-is-bad.html) by the author of the [GPS Speedreader](https://github.com/prichterich/GPS-Speedreader/) discussed this topic back in 2014.
-
-The following proprietary Airoha (PAIR) commands can be used to enable / disable power saving features:
-
-- 680 PAIR_GLP_ENABLE - only applies to 1 Hz, GPS only, fitness navigation mode
-- 690 PAIR_PERIODIC_SET_MODE
-- 700 PAIR_ULP_ENABLE - only applies to fitness navigation mode, and not periodic mode
-- 710 PAIR_ADP_L5_ENABLE - only applies to 1 Hz, periodic mode, fitness navigation mode
-- 720 PAIR_DTM_ENABLE
-- 730 PAIR_FLP_ENABLE - only applies to fitness navigation mode
-- 732 PAIR_ALP_ENABLE - only applies to normal and fitness navigation modes
+- `$PAIR680` PAIR_GLP_ENABLE - only applies to fitness navigation mode at 1 Hz with GPS only
+- `$PAIR690` PAIR_PERIODIC_SET_MODE - designed for asset tracking, livestock monitoring, etc
+- `$PAIR700` PAIR_ULP_ENABLE - only applies to fitness navigation mode at 1 Hz, not periodic mode
+- `$PAIR710` PAIR_ADP_L5_ENABLE - only applies to fitness navigation mode at 1 Hz, not periodic mode
+- `$PAIR720` PAIR_DTM_ENABLE - reduces position updates every 2, 5, or 10 seconds
+- `$PAIR730` PAIR_FLP_ENABLE - only applies to fitness navigation mode at 1 Hz
+- `$PAIR732` PAIR_ALP_ENABLE - only applies to normal and fitness navigation modes
 
 All of these power saving features should be disabled for speedsurfing and windsurfing activities.
 
@@ -101,24 +117,24 @@ All of these power saving features should be disabled for speedsurfing and winds
 
 Settings pertinent to the quality of PVT solutions, essentially input and output filters:
 
-- 058 PAIR_COMMON_SET_MIN_SNR - default = 9
-- 060 PAIR_COMMON_SET_ESTIMATED_NUM - default = 0
-- 064 PAIR_COMMON_SET_HACC_LIMIT - default = 0 (disabled)
-- 068 PAIR_COMMON_SET_HDOP_THRESHOLD = 0 (disabled)
-- 070 PAIR_COMMON_SET_STATIC_THRESHOLD = 0 (disabled)
-- 072 PAIR_COMMON_SET_ELEV_MASK - default = 5
+- `$PAIR058` PAIR_COMMON_SET_MIN_SNR - default = 9
+- `$PAIR060` PAIR_COMMON_SET_ESTIMATED_NUM - default = 0
+- `$PAIR064` PAIR_COMMON_SET_HACC_LIMIT - default = 0 (disabled)
+- `$PAIR068` PAIR_COMMON_SET_HDOP_THRESHOLD = 0 (disabled)
+- `$PAIR070` PAIR_COMMON_SET_STATIC_THRESHOLD = 0 (disabled)
+- `$PAIR072` PAIR_COMMON_SET_ELEV_MASK - default = 5
 
-Active interference cancellation (AIC) may be desirable:
+Active interference cancellation (AIC) may be useful:
 
-- 074 PAIR_COMMON_SET_AIC_ENABLE
+- `$PAIR074` PAIR_COMMON_SET_AIC_ENABLE
 
 CPU frequency may need to be changed for higher output rates:
 
-- 106 PAIR_COMMON_SET_CPU_FREQ_LEVEL
+- `$PAIR106` PAIR_COMMON_SET_CPU_FREQ_LEVEL
 
 Support for BeiDou B1C is specific to the AG3352 and not available on the AG3335M:
 
-- 158 PAIR_COMMON_SET_B1C_ENABLE
+- `$PAIR158` PAIR_COMMON_SET_B1C_ENABLE
 
 
 

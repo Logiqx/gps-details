@@ -72,6 +72,6 @@ There is a nice blog article talking about the AG3335 family by [Kalmix](https:/
 
 
 
-### GNSS Settings
+### Proprietary Airoha (PAIR) Commands
 
-Airoha GNSS settings are described an a separate page - see [link](settings.md).
+Proprietary Airoha (PAIR) commands are described an a separate page - see [link](settings.md).
