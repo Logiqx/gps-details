@@ -88,7 +88,9 @@ The fix rate (and NMEA output rate) are set by the following proprietary Airoha 
 
 Power saving is attractive for sports such as running and cycling but they are unnecessary for windsurfing / speedsurfing. Power saving comes at the expense of data quality which in most sports is not hugely important, but for a sport that measures performance using instantaneous top speeds, power saving is highly undesirable.
 
-The speedsurfing community have long been aware that low power settings can significantly impact GPS accuracy. A blog [post](https://boardsurfr.blogspot.com/2014/07/low-power-is-bad.html) by the author of the [GPS Speedreader](https://github.com/prichterich/GPS-Speedreader/) discussed this topic back in 2014. An overview of power saving on the AG3335M is on the Airoha website:
+The speedsurfing community have long been aware that low power settings can significantly impact GPS accuracy. A blog [post](https://boardsurfr.blogspot.com/2014/07/low-power-is-bad.html) by the author of the [GPS Speedreader](https://github.com/prichterich/GPS-Speedreader/) discussed this topic back in 2014.
+
+An overview of power saving on the AG3335M is on the Airoha website:
 
 - [Low Power Dual-frequency Multi-constellation GNSS Receiver Designed for Wearable Applications (AG3335 Series) [ION GNSS+ 2022]](https://www.airoha.com/products/p/VXKPfHI9iDCvsRWN).
 
