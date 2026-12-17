@@ -8,9 +8,9 @@ Date: 17 Dec 2026
 
 ### Overview
 
-I first investigated Proprietary Airoha (`$PAIR`) commands when investigating the [COROS smoothing](../../devices/coros/smoothing/update.md) and testing the [Forerunner 255](../../devices/garmin/review/airoha.md) in 2024.
+Proprietary Airoha (`$PAIR`) commands were considered in respect to [COROS smoothing](../../devices/coros/smoothing/update.md) and the [Forerunner 255](../../devices/garmin/review/airoha.md) in 2024.
 
-Some of the most important / relevant commands are listed on this page. Topics include:
+Some of the most important / relevant commands are listed on this page, including the following:
 
 - Accuracy Estimates
 - Activity Modes
@@ -18,7 +18,7 @@ Some of the most important / relevant commands are listed on this page. Topics i
 - Power Saving Modes
 - Other Settings
 
-I have copied some of the original content from the COROS investigation, and included some additions.
+This page uses some of the original content of the COROS smoothing investigation, plus some recent discoveries.
 
 
 
