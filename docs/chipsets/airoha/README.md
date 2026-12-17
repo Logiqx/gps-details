@@ -69,3 +69,9 @@ The AG3335M supports L1 + L5 and appeared in a lot of different watches supporti
 First observed in the [COROS](../../devices/coros/chipsets/README.md) VERTIX 2 which was announced in Aug 2021.
 
 There is a nice blog article talking about the AG3335 family by [Kalmix](https://www.kalmixtech.com/blogs/blog/ag3335-variants-explained-m-a-at-ad).
+
+
+
+### GNSS Settings
+
+Airoha GNSS settings are described an a separate page - see [link](settings.md).
