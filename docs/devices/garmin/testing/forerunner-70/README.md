@@ -53,6 +53,18 @@ A quick summary of the observations, but readers are advised to read the individ
 
 
 
+### Filtering Thoughts
+
+Trawling through various documents listing Proprietary Airoha (PAIR) commands something jumped out.
+
+- `$PAIR160` PAIR_COMMON_SET_IMMEDIATE_SPEED_MODE - default = 0 (disabled)
+
+Locosys states "This mode results in greater acceleration and less smoothing of speed than normal mode".
+
+See the page of [PAIR commands](../../../../chipsets/airoha/settings.md) for more details, and the Locosys documentation that describes `$PAIR160`.
+
+
+
 ### Interim Conclusions
 
 The Forerunner appears to perform pretty well on the water and especially good for a low budget.
