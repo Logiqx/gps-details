@@ -27,7 +27,7 @@ I have copied some of the original content from the COROS investigation, and inc
 The following commands can be used to get 3D accuracy estimates from Airoha chipsets:
 
 - `$PAIR030` PAIR_COMMON_GET_POS_XYZ includes 1-sigma accuracy estimate in meters
-- `$PAIR031` PAIR_COMMON_GET_VEL_XYZ includes 1-sigma accuracy estimate in (m/s)
+- `$PAIR031` PAIR_COMMON_GET_VEL_XYZ includes 1-sigma accuracy estimate in m/s
 
 Quectel also provide the following proprietary command on their Airoha GNSS modules:
 
