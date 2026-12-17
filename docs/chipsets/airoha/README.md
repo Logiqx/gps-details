@@ -43,9 +43,9 @@ The AG3352 supports L1 only and is a newer chip than the AG3335MN.
 
 First referenced in announcement for [Quectel LC76G](https://www.gpsworld.com/quectel-launches-high-performance-gnss-positioning-module/) in Jun 2022.
 
-First observed in the Garmin [vívoactive 6](../../devices/garmin/watches/vivoactive.md) which was released in Apr 2025.
+First observed in the Garmin [vívoactive 6](../../devices/garmin/watches/vivoactive.md) which was released in Apr 2025, but also in the [Forerunner 70 + 170](../../devices/garmin/watches/forerunner.md).
 
-Garmin watches have opted for the AG3352B where the "B" denotes BGA packaging.
+Garmin watches have opted for the AG3352B where the "B" likely denotes BGA packaging.
 
 
 
