@@ -58,7 +58,10 @@ The table below is a brief summary:
 |  8   |     -      |        -         |        -        |
 |  9   |    Bike    |      10000       |       30        |
 
-Locosys say the default is "fitness", but the best for speed sailing would almost certainly be "normal" or perhaps "bike".
+Notes:
+
+- Locosys say the default is "fitness", but the best for speed sailing would almost certainly be "normal" or perhaps "bike"
+- The max speeds were taken from the Quectel [LC29H + LC79H](https://forums.quectel.com/uploads/short-url/gJTnPOK8MkEJIgLFR7QgjvrpUey.pdf) protocol specification
 
 
 
