@@ -81,13 +81,15 @@ The fix rate (and NMEA output rate) are set by the following proprietary Airoha 
 
 
 
-### Power Saving Modes
+### Power Saving
 
-Power saving options are attractive for sports such as running and cycling but they are unnecessary for windsurfing / speedsurfing. Power saving comes at the expense of data quality which in most sports is not hugely important, but for a sport that measures performance using instantaneous top speeds, power saving is highly undesirable.
+Power saving is attractive for sports such as running and cycling but they are unnecessary for windsurfing / speedsurfing. Power saving comes at the expense of data quality which in most sports is not hugely important, but for a sport that measures performance using instantaneous top speeds, power saving is highly undesirable.
 
 The speedsurfing community have long been aware that low power settings can significantly impact GPS accuracy. A blog [post](https://boardsurfr.blogspot.com/2014/07/low-power-is-bad.html) by the author of the [GPS Speedreader](https://github.com/prichterich/GPS-Speedreader/) discussed this topic back in 2014. An overview of power saving on the AG3335M is on the Airoha website:
 
 - [Low Power Dual-frequency Multi-constellation GNSS Receiver Designed for Wearable Applications (AG3335 Series) [ION GNSS+ 2022]](https://www.airoha.com/products/p/VXKPfHI9iDCvsRWN).
+
+#### Power Saving Modes
 
 Airoha chipsets provide a number of different power saving modes:
 
@@ -98,6 +100,8 @@ Airoha chipsets provide a number of different power saving modes:
 - Duty Tracking Mode (DTM)
 - Fitness Low Power (FLP)
 - Adaptive Low Power (ALP)
+
+#### Power Saving Commands
 
 The following commands can be used to enable / disable the power saving modes:
 
@@ -115,6 +119,8 @@ All of these power saving features should be disabled for speedsurfing and winds
 
 ### Other Settings
 
+#### Input / Output Filters
+
 Settings pertinent to the quality of PVT solutions, essentially input and output filters:
 
 - `$PAIR058` PAIR_COMMON_SET_MIN_SNR - default = 9
@@ -124,17 +130,29 @@ Settings pertinent to the quality of PVT solutions, essentially input and output
 - `$PAIR070` PAIR_COMMON_SET_STATIC_THRESHOLD = 0 (disabled)
 - `$PAIR072` PAIR_COMMON_SET_ELEV_MASK - default = 5
 
-Active interference cancellation (AIC) may be useful:
+#### Active Interference Cancellation
+
+Active Interference Cancellation (AIC) may be useful:
 
 - `$PAIR074` PAIR_COMMON_SET_AIC_ENABLE
+
+#### CPU Frequency
 
 CPU frequency may need to be changed for higher output rates:
 
 - `$PAIR106` PAIR_COMMON_SET_CPU_FREQ_LEVEL
 
+#### BeiDou B1C
+
 Support for BeiDou B1C is specific to the AG3352 and not available on the AG3335M:
 
 - `$PAIR158` PAIR_COMMON_SET_B1C_ENABLE
+
+#### Immediate Speed Mode
+
+Immediate Speed Mode is described by [Locosys](https://www.locosystech.com/en/page/Command-list.html?googsrc=ai-uk), and may be the cause of aliasing on Garmin watches:
+
+- `$PAIR160` PAIR_COMMON_SET_IMMEDIATE_SPEED_MODE - default = 0 (disabled)
 
 
 
@@ -142,7 +160,8 @@ Support for BeiDou B1C is specific to the AG3352 and not available on the AG3335
 
 Third party documentation that describes the various proprietary Airoha (PAIR) commands.
 
-- [Locosys Commands List](https://www.locosystech.com/Templates/att/LOCOSYS_AG3335M,MN%20Product_Command%20List_v1.1(SDK_3.2.1).pdf?lng=en) - AG3335M
+- [Locosys Commands List](https://www.locosystech.com/Templates/att/LOCOSYS_AG3335M,MN%20Product_Command%20List_v1.1(SDK_3.2.1).pdf?lng=en) - AG3335M + AG3335MN
+- [Locosys Commands List](https://www.locosystech.com/Templates/att/LOCOSYS_AG3352Q%20Product_Command%20List_v1.1(SDK_3.2.1).pdf?lng=en) - AG3352Q
 - [SIMCom SIM68D Series NMEA Message User Guide](https://en.simcom.com/technical_files.html?pro_cat=10&pro_li=71&time=0&filetype=0) - confirmed as [AG3335M](https://www.avnet.com/wps/wcm/connect/onesite/3a0ea576-cf1b-4a79-8479-5fff508b3c01/EBV-IoT+-+SIMCom+GNSS+Modules+Info+Sheet.pdf?MOD=AJPERES&CVID=nxzMVxi&CVID=nxvsTVu&srsltid=AfmBOopCaoUOA7bpMqRLKpTbZg2-YQLGgqttJoFp0sA4-TuMiJUObcdp)
 - [Quectel LC29H Series & LC79H (AL) GNSS Protocol Specification](https://forums.quectel.com/uploads/short-url/gJTnPOK8MkEJIgLFR7QgjvrpUey.pdf) - confirmed as [AG3335 platform](https://www.quectel.com/news-and-pr/gnss-lc29h-launch/)
 - [Quectel LC26G, LC76G, LC86G - Protocol specification](https://www.sigmaelectronica.net/wp-content/uploads/2024/07/quectel_lc26gablc76glc86g_series_gnss_protocol_specification_v1-4.pdf) - confirmed as AG3352
